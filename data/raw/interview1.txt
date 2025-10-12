@@ -1,0 +1,9 @@
+Case ID: 2023-101
+Date: 14/03/2023
+Officer: Detective Marko
+Suspect: John Doe
+
+Statement:
+John admitted he was at the convenience store during the robbery but claimed he did not participate.
+He said two other men forced him to wait by the entrance.
+He denied carrying any weapon and insisted he did not receive money.
